@@ -1,0 +1,20 @@
+name = "islamic-academic-community"
+main = "worker.js"
+compatibility_date = "2025-12-01"
+
+[assets]
+directory = "."
+binding = "ASSETS"
+
+[[r2_buckets]]
+binding = "IAC_UPLOADS"
+bucket_name = "iac-uploads"
+
+# Shared cross-device member ID registry
+[[kv_namespaces]]
+binding = "IAC_REGISTRY"
+id = "93451b76532145ca964e698186bd5853"
+
+# Optional: uncomment and set your Formspree URL to receive upload notifications
+# [vars]
+# FORMSPREE_ENDPOINT = "https://formspree.io/f/YOUR_FORM_ID"
