@@ -6,10 +6,6 @@ compatibility_date = "2025-12-01"
 directory = "."
 binding = "ASSETS"
 
-[[r2_buckets]]
-binding = "IAC_UPLOADS"
-bucket_name = "iac-uploads"
-
 # Shared cross-device member ID registry
 [[kv_namespaces]]
 binding = "IAC_REGISTRY"
